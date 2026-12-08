@@ -1,0 +1,75 @@
+:root {
+  color-scheme: dark;
+  --bg: #111214;
+  --bg-2: #191B1F;
+  --surface: #22252A;
+  --surface-hi: #2A2E34;
+  --text: #F4F2EC;
+  --text-2: #92959C;
+  --text-3: #5E6168;
+  --lime: #C7FF45;
+  --lime-dim: rgba(199, 255, 69, 0.14);
+  --blue: #536BFF;
+  --blue-dim: rgba(83, 107, 255, 0.16);
+  --danger: #FF6B5E;
+  --border: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --glass: rgba(34, 37, 42, 0.55);
+  --shadow-lg: 0 40px 80px -20px rgba(0, 0, 0, 0.6);
+  --shadow-md: 0 18px 40px -12px rgba(0, 0, 0, 0.5);
+
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, sans-serif;
+
+  --radius-s: 6px;
+  --radius-m: 12px;
+  --radius-l: 20px;
+
+  --sidebar-w: 84px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #F3F4F6;
+  --bg-2: #FFFFFF;
+  --surface: #FFFFFF;
+  --surface-hi: #E8EAED;
+  --text: #191B1F;
+  --text-2: #626770;
+  --text-3: #858B93;
+  --lime: #8DBB27;
+  --lime-dim: rgba(141, 187, 39, 0.14);
+  --blue: #536BFF;
+  --blue-dim: rgba(83, 107, 255, 0.12);
+  --danger: #D94B40;
+  --border: rgba(25, 27, 31, 0.1);
+  --border-strong: rgba(25, 27, 31, 0.18);
+  --glass: rgba(255, 255, 255, 0.78);
+  --shadow-lg: 0 40px 80px -20px rgba(20, 25, 35, 0.16);
+  --shadow-md: 0 18px 40px -12px rgba(20, 25, 35, 0.12);
+}
+
+@media (prefers-color-scheme: light) {
+  :root[data-theme='system'] {
+    color-scheme: light;
+    --bg: #F3F4F6;
+    --bg-2: #FFFFFF;
+    --surface: #FFFFFF;
+    --surface-hi: #E8EAED;
+    --text: #191B1F;
+    --text-2: #626770;
+    --text-3: #858B93;
+    --lime: #8DBB27;
+    --lime-dim: rgba(141, 187, 39, 0.14);
+    --blue: #536BFF;
+    --blue-dim: rgba(83, 107, 255, 0.12);
+    --danger: #D94B40;
+    --border: rgba(25, 27, 31, 0.1);
+    --border-strong: rgba(25, 27, 31, 0.18);
+    --glass: rgba(255, 255, 255, 0.78);
+    --shadow-lg: 0 40px 80px -20px rgba(20, 25, 35, 0.16);
+    --shadow-md: 0 18px 40px -12px rgba(20, 25, 35, 0.12);
+  }
+}
